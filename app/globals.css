@@ -1,0 +1,64 @@
+@import "../styles/index.css";
+
+:root {
+  --app-bg: #ffffff;
+  --app-bg-muted: #f7f9fc;
+  --app-surface: #ffffff;
+  --app-surface-hover: #f7f9fc;
+  --app-text: #111827;
+  --app-text-secondary: #4b5563;
+  --app-text-muted: #6b7280;
+  --app-border: #e5e7eb;
+  --app-border-soft: #f3f4f6;
+  --app-nav-bg: rgba(255, 255, 255, 0.9);
+  --app-nav-shadow: 0 1px 8px rgba(0, 0, 0, 0.06);
+  --app-primary-button: #111827;
+  --app-primary-button-hover: #1f2937;
+  --app-primary-button-text: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --app-bg: #020617;
+  --app-bg-muted: #0f172a;
+  --app-surface: #111827;
+  --app-surface-hover: #1f2937;
+  --app-text: #f8fafc;
+  --app-text-secondary: #cbd5e1;
+  --app-text-muted: #94a3b8;
+  --app-border: #334155;
+  --app-border-soft: #1e293b;
+  --app-nav-bg: rgba(2, 6, 23, 0.88);
+  --app-nav-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+  --app-primary-button: #f8fafc;
+  --app-primary-button-hover: #e2e8f0;
+  --app-primary-button-text: #020617;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+}
+
+pre {
+  overflow-x: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
